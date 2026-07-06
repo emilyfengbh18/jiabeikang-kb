@@ -1,0 +1,56 @@
+打开知识库.html -> index.html
+styles.css -> styles.css
+使用说明_先解压再打开.txt -> usage_instructions.txt
+source_files/2025 JBK ready stock with formulas(含配方)06.11_20250611102918.pdf -> source_files/2025_jbk_ready_stock_with_formulas_06_11_20250611102918.pdf
+source_files/Astaxanthin_Product_Proposal_EN_Landscape.pdf -> source_files/astaxanthin_product_proposal_en_landscape.pdf
+source_files/DHM_Product_Proposal_US_Amazon_Feb_2026.pdf -> source_files/dhm_product_proposal_us_amazon_feb_2026.pdf
+source_files/Female_Cortisol_Supplement_Market_Report_EN.pdf -> source_files/female_cortisol_supplement_market_report_en.pdf
+source_files/Food Facility Registration (FFR) - View Registration.pdf -> source_files/food_facility_registration_ffr_view_registration.pdf
+source_files/GMP-Red Kangaroo International Biotechnology (Guangzhou) Co., Ltd-27年5月-加码.pdf -> source_files/gmp_red_kangaroo_international_biotechnology_guangzhou_co_ltd_275.pdf
+source_files/Gummy series process.（项目跟进表）xlsx.xlsx -> source_files/gummy_series_process_xlsx.xlsx
+source_files/HACCP-Red Kangaroo International Biotechnology (Guangzhou) Co., Ltd.-28年6月.pdf -> source_files/haccp_red_kangaroo_international_biotechnology_guangzhou_co_ltd_286.pdf
+source_files/ISO-FSSC22000-Red Kangaroo International Biotechnology (Guangzhou) Co., Ltd-28年7月.pdf -> source_files/iso_fssc22000_red_kangaroo_international_biotechnology_guangzhou_co_ltd_287.pdf
+source_files/JBK Invoice Sample 2025年8月(1).xlsxpi模板.xlsx -> source_files/jbk_invoice_sample_20258_1_xlsxpi.xlsx
+source_files/Jiabeikang New Products - English Version.pdf -> source_files/jiabeikang_new_products_english_version.pdf
+source_files/Jiabeikang's May Product Proposal (English Version).pdf -> source_files/jiabeikang_s_may_product_proposal_english_version.pdf
+source_files/PI For Product Development 2026.7.1.pdf -> source_files/pi_for_product_development_2026_7_1.pdf
+source_files/Production Follow-up Chart.xlsx -> source_files/production_follow_up_chart.xlsx
+source_files/QDF25-0060953-01A1 (O-GZAFL202501858686)肌酸软糖检测认证.pdf -> source_files/qdf25_0060953_01a1_o_gzafl202501858686.pdf
+source_files/Quotation .pdf -> source_files/quotation.pdf
+source_files/Quotation.xlsx -> source_files/quotation.xlsx
+source_files/Red Kongaroo & Jiabeikang 同一主体.pdf -> source_files/red_kongaroo_jiabeikang.pdf
+source_files/Sample Invoice2026.6.30.pdf -> source_files/sample_invoice2026_6_30.pdf
+source_files/一件代发sop全流程.png -> source_files/sop.png
+source_files/企业微信截图_cb440187-aa65-484e-ba05-8e34a33bffcf.png -> source_files/cb440187_aa65_484e_ba05_8e34a33bffcf.png
+source_files/口味.jpg -> source_files/source_022.jpg
+source_files/口溶膜.docx -> source_files/source_023.docx
+source_files/新品口溶膜产品培训.pdf -> source_files/source_024.pdf
+source_files/淀粉酶和钢模区别.jpg -> source_files/source_025.jpg
+source_files/片剂磨具.jpg -> source_files/source_026.jpg
+source_files/现货产品功效表 (2025)_20250110192348.pdf -> source_files/2025_20250110192348.pdf
+source_files/生产单-模版 2026.xlsx -> source_files/2026.xlsx
+source_files/纪要_06-22 保健品品类与生产流程解析.docx -> source_files/06_22.docx
+source_files/纪要_06-27 打样OA流程规范.pdf -> source_files/06_27_oa.pdf
+source_files/纪要_06-27 打样流程与数据规范.pdf -> source_files/06_27.pdf
+source_files/纪要_06-27 新品开发策略与竞品分析.pdf -> source_files/06_27_2.pdf
+source_files/纳豆激酶胶囊-产品定义.xlsx -> source_files/source_033.xlsx
+source_files/胶囊尺寸.jpg -> source_files/source_034.jpg
+source_files/软糖磨具2025.jpg -> source_files/2025.jpg
+source_files/软胶囊形状.jpg -> source_files/source_036.jpg
+source_files/铁蛋白+肌醇+牛内脏产品分析&产品提案2606.xlsx -> source_files/2606.xlsx
+source_files/（已压缩）Jiabeikang New Products - English Version.pdf -> source_files/jiabeikang_new_products_english_version_2.pdf
+source_files/（已压缩）下单&样品流程及要求.pdf -> source_files/source_039.pdf
+source_files/（已压缩）公司.pdf -> source_files/source_040.pdf
+source_files/（已压缩）各种剂型培训文件.pdf -> source_files/source_041.pdf
+source_files/（已压缩）同行产品ppt.pdf -> source_files/ppt.pdf
+source_files/（已压缩）总手册-外贸部业务SOP实操手册 pptx.pdf -> source_files/sop_pptx.pdf
+source_files/（已压缩）打样需求表要求.pdf -> source_files/source_044.pdf
+customer_packages/公司介绍+资质证书.zip -> customer_packages/company_profile_certificates.zip
+customer_packages/公司介绍+资质证书/Food Facility Registration (FFR) - View Registration.pdf -> customer_packages/company_profile_certificates/food_facility_registration_ffr_view_registration.pdf
+customer_packages/公司介绍+资质证书/GMP-Red Kangaroo International Biotechnology (Guangzhou) Co., Ltd-27年5月-加码.pdf -> customer_packages/company_profile_certificates/gmp_red_kangaroo_international_biotechnology_guangzhou_co_ltd_275.pdf
+customer_packages/公司介绍+资质证书/HACCP-Red Kangaroo International Biotechnology (Guangzhou) Co., Ltd.-28年6月.pdf -> customer_packages/company_profile_certificates/haccp_red_kangaroo_international_biotechnology_guangzhou_co_ltd_286.pdf
+customer_packages/公司介绍+资质证书/ISO-FSSC22000-Red Kangaroo International Biotechnology (Guangzhou) Co., Ltd-28年7月.pdf -> customer_packages/company_profile_certificates/iso_fssc22000_red_kangaroo_international_biotechnology_guangzhou_co_ltd_287.pdf
+customer_packages/公司介绍+资质证书/Red Kongaroo & Jiabeikang 同一主体.pdf -> customer_packages/company_profile_certificates/red_kongaroo_jiabeikang.pdf
+customer_packages/公司介绍+资质证书/（已压缩）公司.pdf -> customer_packages/company_profile_certificates/package_007.pdf
+app.js -> app.js
+(new) -> .nojekyll

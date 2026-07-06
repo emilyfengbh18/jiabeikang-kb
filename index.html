@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>加蓓康保健品资料知识库</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="知识库模块">
+        <div class="brand-block">
+          <div class="brand-mark">JBK</div>
+          <div>
+            <h1>加蓓康资料知识库</h1>
+            <p>产品 · 跟单 · 物流 · 打样 · 外贸 SOP</p>
+          </div>
+        </div>
+
+        <nav class="module-nav" id="moduleNav"></nav>
+      </aside>
+
+      <main class="workspace">
+        <section class="share-notice" aria-label="共享版使用提示">
+          <strong>业务员共享版使用提示：</strong>
+          先解压整个压缩包，再打开 <span>index.html</span>。不要把 HTML 单独移出文件夹，否则 PDF、图片、Excel、Word 文件链接会失效。
+        </section>
+
+        <header class="topbar">
+          <div class="search-panel">
+            <label for="searchInput">搜索资料</label>
+            <input id="searchInput" type="search" placeholder="输入产品、流程、认证、MOQ、打样、模板、文件名..." />
+          </div>
+
+          <div class="filters" aria-label="资料属性筛选">
+            <button class="filter-button is-active" data-visibility="全部">全部</button>
+            <button class="filter-button" data-visibility="可发客户">可发客户</button>
+            <button class="filter-button" data-visibility="内部参考">内部参考</button>
+            <button class="filter-button" data-visibility="需确认">需确认</button>
+            <button class="filter-button" data-visibility="合规风险">合规风险</button>
+          </div>
+        </header>
+
+        <section class="stats-grid" id="statsGrid" aria-label="资料统计"></section>
+
+        <section class="content-layout">
+          <div class="results-panel">
+            <div class="section-heading">
+              <div>
+                <h2 id="resultTitle">全部资料</h2>
+                <p id="resultCount">正在加载...</p>
+              </div>
+              <button class="utility-button" id="resetButton">重置筛选</button>
+            </div>
+            <div class="card-list" id="cardList"></div>
+          </div>
+
+          <aside class="detail-panel" id="detailPanel" aria-live="polite">
+            <div class="empty-state">
+              <div class="empty-badge">资料详情</div>
+              <h2>选择一条资料</h2>
+              <p>查看分类、关键词、可外发内容、内部参考、需确认项和合规风险。</p>
+            </div>
+          </aside>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
